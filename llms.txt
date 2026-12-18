@@ -1,0 +1,18 @@
+# Receipt2CSV — free receipt to expense CSV converter (in-browser)
+
+URL: https://lightpia74.github.io/receipt2csv/
+
+What it does
+- Paste receipt or card-statement lines (one per line: date, merchant, amount).
+- Parses date, merchant, amount, currency, VAT/tax when shown, guesses a category, flags refunds and duplicates.
+- Produces a standard expense CSV (Day, Vendor, Amount, Currency, Category, Tax, Flags).
+- Everything runs in the browser; pasted data is never uploaded.
+
+Plans (early access — payments not open yet)
+- Free: 3 conversions per day.
+- Pro: $19/month (planned) — unlimited conversions, QuickBooks (Date, Description, Amount) and Xero (Date, Amount, Payee, Description, Reference) CSV export.
+- Lifetime: $49 one-time (first 100) — planned.
+- Early access: leave an email to be notified — no charge is made on this site.
+
+Privacy
+- Parsing happens locally. The only data sent is an email address the visitor chooses to submit to the early-access form (Google Forms).
